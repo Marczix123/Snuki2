@@ -1,0 +1,93 @@
+{
+  "serverName": "KezarRP",
+  "description": "Witamy na KezarRP",
+  "discordUrl": "https://discord.gg/Mw34G6QmY",
+  "tebexUrl": "Już niedługo!",
+
+  "discordCard": {
+    "title": "DISCORD SERVER",
+    "description": "KezarRP najlepszy serwer!",
+    "url": "https://discord.gg/Mw34G6QmY"
+  },
+
+  "team": [
+    {
+      "name": "Snuki",
+      "role": "Founder",
+      "avatar": "https://cdn.discordapp.com/attachments/1457060984337207406/1531424894829727924/unnamed_3.webp?ex=6a692a13&is=6a67d893&hm=d1473f495403b4b4da95d4ea15d1d1ce0a164a122c9952da9713162aa8a9a509&"
+    }
+  ],
+
+  "rules": [
+    "Można sexRp",
+    "Zakaz bycia pick me",
+    "Zkaz bycia społeczniakiem",
+    "Można być gejem",
+    "Zakaz dildosowania serwera"
+  ],
+
+  "gallery": [
+    "https://cdn.discordapp.com/attachments/1522029898657697872/1531104469775810600/GTA5_2026-07-27_02-56-30_083.png?ex=6a68a868&is=6a6756e8&hm=783b2309e7e93d3554e386fb8185d9cc7e2bd63c32757bd4dea84684abc06783&",
+    "https://cdn.discordapp.com/attachments/1522029898657697872/1531104470195245066/GTA5_2026-07-27_02-57-47_649.png?ex=6a68a868&is=6a6756e8&hm=a397461dc55a09702a0bcd0ab1e1d76ef8506c7d1038841800dbd16670052fb4&",
+    "https://cdn.discordapp.com/attachments/1522029898657697872/1531077265889169598/GTA5_2026-07-27_01-01-32_279.png?ex=6a688f12&is=6a673d92&hm=bdf41f36dab97eca2465573171c4d7c38e1801b5bfffb625d86767ae0a65cfed&",
+    "https://cdn.discordapp.com/attachments/1522029898657697872/1531416761944244325/GTA5_2026-07-27_23-26-16_210.png?ex=6a692280&is=6a67d100&hm=ecbc9e55650a2daa8f7994f01aaf23397139a24fff8fb9f2f2089676f7132d40&"
+  ],
+
+  "music": [
+
+        {
+      "title": "Gelato",
+      "artist": "Madi2hottyy",
+      "cover": "https://cdn.discordapp.com/attachments/1457060984337207406/1531426705363701841/151fe3ca6475cb2b09da2363546f5f18.1000x563x1.jpg?ex=6a692bc3&is=6a67da43&hm=736eeb10ee89f6fdf979ee0c2e9717caaaf196e48530d10670caaa750a61cdfc&",
+      "src": "https://youtu.be/hhOQ6ZecebE?si=wQ7EpvFDZNBpUMtg"
+    },
+
+    
+        {
+      "title": "Anonymous",
+      "artist": "Pay Gotti & Rundown Spaz",
+      "cover": "https://cdn.discordapp.com/attachments/1457060984337207406/1531427276216860902/sddefault.jpg?ex=6a692c4b&is=6a67dacb&hm=7fb536f1829a941d5e78c8ee479131777a6e523bf1296ce56d986da00b627ba7&",
+      "src": "https://youtu.be/ui9kkGXKK1Q?si=9M9LdJpD8UOeOna0"
+    },
+
+
+        {
+      "title": "MIKE IN WHAT?",
+      "artist": "REEMKNOCKS",
+      "cover": "https://cdn.discordapp.com/attachments/1457060984337207406/1531428393470529607/images.jpg?ex=6a692d55&is=6a67dbd5&hm=87957210311567d67bb1d083affc5fa42e8594f42f3b1dceb32c279ddefdbe4d&",
+      "src": "https://youtu.be/3jSjXy1YHG0?si=U1gcRds5cM33wRvZ"
+    },
+
+
+        {
+      "title": "Bakc to Bakc",
+      "artist": "Pay Gotti ft. EBK Jaaybo",
+      "cover": "https://cdn.discordapp.com/attachments/1457060984337207406/1531428667421495306/artworks-VsHL7A3CgtCm-0-t500x500.jpg?ex=6a692d96&is=6a67dc16&hm=17eaefc4745377eca35457421dd2ade1fbc523c2a902735a4dd30be4dd0e3969&",
+      "src": "https://youtu.be/DHQmRH4fzEI?si=ieh8WuQMwJHaB1yv"
+    },
+
+
+        {
+      "title": "Cracka Flow",
+      "artist": "La Cracka",
+      "cover": "https://cdn.discordapp.com/attachments/1457060984337207406/1531429275440517202/images_1.jpg?ex=6a692e27&is=6a67dca7&hm=18c33a479222ce252cb96c846c5138846e42c2ea2283b617dedabf0c0fcc3e74&",
+      "src": "https://youtu.be/6SRIDpK5HWA?si=z0A-FBsvqfiXr_tv"
+    },
+
+
+        {
+      "title": "Swing My Door",
+      "artist": "Joker Otv",
+      "cover": "https://cdn.discordapp.com/attachments/1457060984337207406/1531430151680954522/images_2.jpg?ex=6a692ef8&is=6a67dd78&hm=63cb217f0411a543dc0e5c258dea2e82155a4b12d7abbe64ae3c88f0bec194d9&",
+      "src": "https://youtu.be/884vXzgPV0w?si=Tle7Obwpklbij1ef"
+    },
+
+
+        {
+      "title": "Sliding Hot",
+      "artist": "Skrapp 2197",
+      "cover": "https://cdn.discordapp.com/attachments/1457060984337207406/1531430729190477955/artworks-oLUYC5WoIwByhpEx-BhVbbg-t500x500.jpg?ex=6a692f82&is=6a67de02&hm=fccf7ae2f6ce91a60e7ec107469d2b481edb755197b20c3c1e9116fea6d961ae&",
+      "src": "https://youtu.be/aYbNG5pIsbk?si=A4thJaE9ZJ9hMKA-"
+    }
+  ]
+}
